@@ -17,7 +17,7 @@ This guide walks through every step to pair, verify, install, and set up **Meta 
 | **Glasses & account** | Ray-Ban Meta Gen 2 (charged, out of the case) and your Meta account for the one-time ownership transfer |
 
 > [!IMPORTANT]
-> **Read before continuing:** One-time setup makes **this PC** the glasses' owner. The glasses accept only one owner at a time, so the **Meta AI phone app** (or another computer) loses access to them until you remove and re-add them there. That return trip to the phone app has not yet been tested by this project.
+> **Read before continuing:** One-time setup makes **this PC** the glasses' owner. The glasses accept only one owner at a time, so the **Meta AI phone app** (or another computer) loses access to them until you return them to your phone. Returning Gen 2 glasses to the Meta AI phone app is verified and straightforward: turn phone Bluetooth back on, fold both arms closed, hold the capture button on top until the interior light blinks **blue**, and re-add them in the Meta AI app (takes a couple of minutes).
 
 ---
 

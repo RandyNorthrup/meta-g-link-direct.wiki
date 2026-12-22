@@ -90,9 +90,12 @@ Yes. Close OBS (or make sure no glasses source is live) and run the 60-second st
 ```
 
 ### How do I give the glasses back to the Meta AI phone app?
+Verified on **Ray-Ban Meta Gen 2** (takes a couple of minutes):
+
 1. *(Optional)* Select **Forget these glasses** in OBS source properties so this computer no longer attempts to connect.
 2. Turn Bluetooth back on on your phone.
-3. Open the **Meta AI** phone app, remove the glasses, and add/pair them again there. *(Note: this return trip has not yet been directly tested by this project.)*
+3. Fold both arms of the glasses closed, then press and hold the **capture button on top** until the interior LED blinks **blue** (pairing mode).
+4. Open the **Meta AI** phone app and add the glasses again there.
 
 ### Does Meta G Link Direct work with Ray-Ban Meta Gen 3?
 **Not verified yet.** Community testing is actively open in [**Issue #4**](https://github.com/RandyNorthrup/meta-g-link-direct/issues/4). Version `0.5.2` resolved the `/pair` TLS 1.3 HTTP 403 and added upstream Visor parity (`secondary_cert`, `0x1042` reporting, 90 s button-press wait, safe diagnostic errors).
