@@ -19,14 +19,14 @@ sequenceDiagram
 
     OBS->>Link: Source goes live (MediaDemand: video/audio/profile)
     Link->>BT: Open bonded Meta RFCOMM service
-    BT<-->Glasses: AirShield handshake (ECDH P-256, HKDF-SHA256, AES-256-CBC + HMAC-SHA256)
+    BT<<->>Glasses: AirShield handshake (ECDH P-256, HKDF-SHA256, AES-256-CBC + HMAC-SHA256)
     BT->>Glasses: svc36 Trust proof (ECDSA P-256 with OS-sealed owner key)
-    BT<-->Glasses: EndLinkSetup → Session Ready
+    BT<<->>Glasses: EndLinkSetup to Session Ready
     Link->>Glasses: svc10 CreateSoftApNetwork (0x1000, 2.4 GHz, 20 MHz, fresh CSPRNG WPA2 passphrase)
     Glasses-->>Link: svc10 SoftApNetworkInfo (0x1001, IP address + TCP media port)
     Link->>WiFi: Join temporary SoftAP profile (Native Wi-Fi / NetworkManager / CoreWLAN Helper)
-    WiFi<-->Glasses: WPA2 association + DHCP lease
-    Link<-->Glasses: TCP connect → second AirShield + svc36 Trust session
+    WiFi<<->>Glasses: WPA2 association + DHCP lease
+    Link<<->>Glasses: TCP connect and second AirShield + svc36 Trust session
     Link->>Glasses: svc28 StartApp(Livestream=3) + CompanionDeviceInit (device-status subscribe)
     Glasses-->>Link: svc28 DeviceState pushes (2005–2044 → battery %, charging state)
     Link->>Glasses: svc51350 SessionSettings + ConfigureVideo + ConfigureAudio + ControlStream(START)
